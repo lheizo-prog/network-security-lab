@@ -337,6 +337,6 @@ Este laboratório servirá como base para os próximos experimentos do projeto, 
 
 ## Arquivos
 
-- [`lab.pkt`](lab.pkt) — arquivo da simulação no Cisco Packet Tracer.
+- [`VLAN.pkz`](lab.pkt) — arquivo da simulação no Cisco Packet Tracer.
 - [`topology.png`](topology.png) — imagem da topologia utilizada.
 - [`troubleshooting.md`](troubleshooting.md) — documentação da dificuldade encontrada durante a configuração do trunk e do processo utilizado para solucioná-la.
